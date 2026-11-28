@@ -3,6 +3,14 @@
     <channel>
         <title>Darksphere</title>
         <item>
+            <title>0.9.2</title>
+            <pubDate>Fri, 27 Nov 2026 20:22:18 -0500</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.9.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/gitpcl/darksphere-releases/releases/download/v0.9.2/Darksphere-0.9.2.zip" length="4450331" type="application/octet-stream" sparkle:edSignature="+46giU0Iez71983FowKLGC/EXQOT2caKO4+aZbhWakH5x+ge2RFqu+IBOn5Qn9o+sJgNNcFOo+bcTz1z0DrrBg=="/>
+        </item>
+        <item>
             <title>0.9.1</title>
             <pubDate>Fri, 27 Nov 2026 17:36:07 -0500</pubDate>
             <sparkle:version>3</sparkle:version>
